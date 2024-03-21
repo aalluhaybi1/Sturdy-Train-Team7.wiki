@@ -1,8 +1,8 @@
-Welcome to the sturdy-octo-train wiki!!!
+Welcome to the CIS 486 big project wiki!!!
 
 ***
 
-The Rental & Services Management System project aims to ease the moving-in process for international students (and in-state students).
+The project aims to simplify the process of moving in for both international and in-state students through the Rental & Services Management System.
 ### Team member:
 * Saleh Basalim.
 * Ayman Alluhaybi
