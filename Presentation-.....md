@@ -59,6 +59,9 @@
 
 ## 4. Close To Campus.
 ![Screenshot 2024-04-22 060757Cl](https://github.com/aalluhaybi1/Sturdy-Train-Team7/assets/156353463/a4d339f0-fb73-4fdc-a3c5-052c7b0834a1)
+
+***
+### - Will found some actives and restaurants
 ![Screenshot 2024-04-23 004801](https://github.com/aalluhaybi1/Sturdy-Train-Team7/assets/156353463/af91e6dc-4e3a-45a8-b144-1064c97f32e9)
 ![Screenshot 2024-04-23 004819](https://github.com/aalluhaybi1/Sturdy-Train-Team7/assets/156353463/e820b571-7fbf-4bea-b3db-0a3206704189)
 ![Screenshot 2024-04-23 004851](https://github.com/aalluhaybi1/Sturdy-Train-Team7/assets/156353463/943cff88-5cf9-4408-b22f-6769ac89013f)
