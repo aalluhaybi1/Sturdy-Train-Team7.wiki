@@ -36,3 +36,21 @@
 ## 3. After you get to Florence now you have to find a house so we going to go Housing section: 
 ![Screenshot 2024-04-22 060713](https://github.com/aalluhaybi1/Sturdy-Train-Team7/assets/156353463/662e07f4-6bcb-4fc6-84ab-d74e6c829f8e)
 
+***
+
+## - We see two option family and individual..
+![Screenshot 2024-04-22 213008](https://github.com/aalluhaybi1/Sturdy-Train-Team7/assets/156353463/67f7dfcf-645a-4bb6-8667-9d45d9d545ed)
+![Screenshot 2024-04-22 213026](https://github.com/aalluhaybi1/Sturdy-Train-Team7/assets/156353463/93705bc6-491b-4f57-844d-4456e3992acd)
+
+***
+
+## - let's go to family section.
+### We see two deferent apartment.
+![Screenshot 2024-04-22 235309](https://github.com/aalluhaybi1/Sturdy-Train-Team7/assets/156353463/d0c8d40c-e254-4ea6-a28a-4f125efc1f3b)
+![Screenshot 2024-04-22 235331](https://github.com/aalluhaybi1/Sturdy-Train-Team7/assets/156353463/11cf1b94-a6ec-4c3c-a7af-e1c073bfc71f)
+- ## For more info select which apartment you want and click submit button to take you to there website. 
+![Screenshot 2024-04-23 000413](https://github.com/aalluhaybi1/Sturdy-Train-Team7/assets/156353463/9a440c67-00fd-4f05-8ada-e09ed45afb5d)
+
+***
+## individual section.
+![Screenshot 2024-04-23 000846](https://github.com/aalluhaybi1/Sturdy-Train-Team7/assets/156353463/9314b934-eaa1-4274-a93e-d235ab681f06)
