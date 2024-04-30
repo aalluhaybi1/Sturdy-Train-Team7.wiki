@@ -25,7 +25,7 @@
 ***
 
 
-## 2. Let's go to Transportation.
+## 2. Let's go to the first section for our app >> Transportation.
 ![Screenshot 2024-04-22 060632](https://github.com/aalluhaybi1/Sturdy-Train-Team7/assets/156353463/d4dad4d1-c97a-4f31-96fc-2ebf1c28bf97)
 ![Screenshot 2024-04-22 061745](https://github.com/aalluhaybi1/Sturdy-Train-Team7/assets/156353463/d0966893-5b00-4d6f-91c1-4e0f6e61f36d)
 ![Screenshot 2024-04-22 061911](https://github.com/aalluhaybi1/Sturdy-Train-Team7/assets/156353463/485b297c-69be-498b-8ba9-4b920c806cfb)
