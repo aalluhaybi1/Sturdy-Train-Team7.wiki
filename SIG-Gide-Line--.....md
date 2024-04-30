@@ -18,7 +18,6 @@
 
 ***
 
-## Solution >>
 > ### "Hey everyone, so today we've got something really cool to share with you all. But before we dive into it, let's talk about something we international students know all too well – the struggles of getting settled in a new country, especially when it comes to finding a place to live.
 
 > ### Picture this: you land at Hansville Airport, thinking your university is just a quick ten-minute hop away. But surprise! Turns out, it's a whopping hour and a half drive. Some of us ended up renting cars, while others relied on Uber to get to campus.
