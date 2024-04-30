@@ -29,15 +29,10 @@
 ![Screenshot 2024-04-22 060632](https://github.com/aalluhaybi1/Sturdy-Train-Team7/assets/156353463/d4dad4d1-c97a-4f31-96fc-2ebf1c28bf97)
 ![Screenshot 2024-04-22 061745](https://github.com/aalluhaybi1/Sturdy-Train-Team7/assets/156353463/d0966893-5b00-4d6f-91c1-4e0f6e61f36d)
 
-
-
-
-
-
-
-
 ### UNA shuttle Is the best option since is free but you most send an email to make your reservations or you could fill out here and they will send your
 
+***
+> ### We have created a flight information label so that the student can register for it easily. We will complete the necessary registration for the student and send the given information to the UNA shutlle serves.
 ![Screenshot 2024-04-22 061911](https://github.com/aalluhaybi1/Sturdy-Train-Team7/assets/156353463/485b297c-69be-498b-8ba9-4b920c806cfb) 
 ![Screenshot 2024-04-29 194212](https://github.com/aalluhaybi1/Sturdy-Train-Team7/assets/156353463/75f4c14d-7087-4e37-b25b-4f868532d1b7)
 
