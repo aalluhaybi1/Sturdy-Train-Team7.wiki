@@ -19,6 +19,16 @@
 ***
 
 ## Solution >>
+> ### "Hey everyone, so today we've got something really cool to share with you all. But before we dive into it, let's talk about something we international students know all too well – the struggles of getting settled in a new country, especially when it comes to finding a place to live.
+
+> ### Picture this: you land at Hansville Airport, thinking your university is just a quick ten-minute hop away. But surprise! Turns out, it's a whopping hour and a half drive. Some of us ended up renting cars, while others relied on Uber to get to campus.
+
+> ### And then comes the apartment hunt. You'd think it'd be a piece of cake, right? Wrong. Most places ask for a social security number, throwing a major wrench in our plans.
+
+> ### But fear not, because that's where our little brainchild comes in – una student housing. Yep, we've come up with an app to make finding student-friendly housing a breeze. So buckle up, folks, because we're about to revolutionize the way international students settle into their new digs!"
+
+***
+
 ## 1. Began with Interface 
 ![Screenshot 2024-04-22 055115](https://github.com/aalluhaybi1/Sturdy-Train-Team7/assets/156353463/657cfb86-fcf0-4db7-83d0-de4d3a59e047)
 ![Screenshot 2024-04-22 060632TR](https://github.com/aalluhaybi1/Sturdy-Train-Team7/assets/156353463/a138c1c3-bb89-40e4-ae8d-934c66551fe6)
