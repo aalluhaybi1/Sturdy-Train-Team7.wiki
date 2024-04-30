@@ -34,6 +34,9 @@
 ***
 > ### We have created a flight information label so that the student can register for it easily. We will complete the necessary registration for the student and send the given information to the UNA shutlle serves.
 ![Screenshot 2024-04-22 061911](https://github.com/aalluhaybi1/Sturdy-Train-Team7/assets/156353463/485b297c-69be-498b-8ba9-4b920c806cfb) 
+
+***
+> ### After the data is registered by the student, it will appear to us here library record.
 ![Screenshot 2024-04-29 194212](https://github.com/aalluhaybi1/Sturdy-Train-Team7/assets/156353463/75f4c14d-7087-4e37-b25b-4f868532d1b7)
 
 ![Screenshot 2024-04-29 000507](https://github.com/aalluhaybi1/Sturdy-Train-Team7/assets/156353608/e5b7e71b-215f-4356-bf97-cad16b9623e7)
